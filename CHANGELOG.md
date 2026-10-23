@@ -2,3 +2,4 @@
 
 ## 1.0.0
 - Quản lý sản phẩm: thêm, xem danh sách
+- Danh sách sản phẩm: GET /api/products
